@@ -1,0 +1,53 @@
+# Expo
+.expo/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# Node
+node_modules/
+.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+/node_modules
+yarn.lock
+package-lock.json
+bun.lock
+
+# OS
+Thumbs.db
+.DS_Store
+
+# EAS
+eas.json
+.expo-shared/
+.expo-env
+
+# Build
+build/
+.eas/

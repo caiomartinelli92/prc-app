@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "PRC Joyful Track",
+    "slug": "pcr-joyful-track",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "pcrjoyfultrack",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTabletMode": false,
+      "bundleIdentifier": "com.minddev.pcrjoyfultrack",
+      "minimumOSVersion": "13.0"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.minddev.pcrjoyfultrack",
+      "minSdkVersion": 26,
+      "targetSdkVersion": 35
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [],
+    "updates": {
+      "enabled": false
+    }
+  }
+}
